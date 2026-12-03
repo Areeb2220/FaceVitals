@@ -1,0 +1,17 @@
+{
+  "UBFC-rPPG": {
+    "valid": true,
+    "subjects": 5,
+    "reason": "OK"
+  },
+  "PURE": {
+    "valid": true,
+    "subjects": 5,
+    "reason": "OK"
+  },
+  "MMPD": {
+    "valid": false,
+    "subjects": 0,
+    "reason": "Directory not found"
+  }
+}

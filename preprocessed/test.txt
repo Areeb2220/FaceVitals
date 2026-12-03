@@ -1,0 +1,17 @@
+/Users/macm4/Desktop/MMC_App/rppg/preprocessed/pure_05-01_chunk001.npz
+/Users/macm4/Desktop/MMC_App/rppg/preprocessed/mmpd_subject5_p5_3_chunk000.npz
+/Users/macm4/Desktop/MMC_App/rppg/preprocessed/mmpd_subject2_p2_2_chunk001.npz
+/Users/macm4/Desktop/MMC_App/rppg/preprocessed/ubfc_subject03_chunk000.npz
+/Users/macm4/Desktop/MMC_App/rppg/preprocessed/ubfc_subject04_chunk001.npz
+/Users/macm4/Desktop/MMC_App/rppg/preprocessed/mmpd_subject1_p1_4_chunk000.npz
+/Users/macm4/Desktop/MMC_App/rppg/preprocessed/ubfc_subject01_chunk000.npz
+/Users/macm4/Desktop/MMC_App/rppg/preprocessed/ubfc_subject05_chunk002.npz
+/Users/macm4/Desktop/MMC_App/rppg/preprocessed/mmpd_subject3_p3_4_chunk000.npz
+/Users/macm4/Desktop/MMC_App/rppg/preprocessed/ubfc_subject04_chunk000.npz
+/Users/macm4/Desktop/MMC_App/rppg/preprocessed/mmpd_subject3_p3_2_chunk001.npz
+/Users/macm4/Desktop/MMC_App/rppg/preprocessed/mmpd_subject5_p5_3_chunk002.npz
+/Users/macm4/Desktop/MMC_App/rppg/preprocessed/ubfc_subject01_chunk001.npz
+/Users/macm4/Desktop/MMC_App/rppg/preprocessed/mmpd_subject4_p4_3_chunk001.npz
+/Users/macm4/Desktop/MMC_App/rppg/preprocessed/mmpd_subject2_p2_1_chunk002.npz
+/Users/macm4/Desktop/MMC_App/rppg/preprocessed/mmpd_subject4_p4_0_chunk002.npz
+/Users/macm4/Desktop/MMC_App/rppg/preprocessed/mmpd_subject5_p5_2_chunk001.npz
